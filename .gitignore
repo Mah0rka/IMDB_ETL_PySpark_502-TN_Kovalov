@@ -1,0 +1,15 @@
+# дані IMDB і результати Spark - великі, у репозиторій не потрапляють
+imdb-data/
+imdb-stage/
+imdb-results/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# службові файли
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.venv/
+_report/
