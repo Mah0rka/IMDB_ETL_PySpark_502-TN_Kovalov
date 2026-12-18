@@ -61,3 +61,9 @@ docker compose run --rm spark main.py 1 7    # лише завдання 1 і 7
 - `develop` - інтеграційна гілка;
 - `feature/*` - окремі частини роботи, зливаються в `develop` через pull request,
   а `develop` у `main` - після завершення всіх завдань.
+
+## Результати
+
+![Завдання 2, 3, 5, 6](docs/results_tasks_2_3_5_6.png)
+
+![Завдання 7, 8](docs/results_tasks_7_8.png)
