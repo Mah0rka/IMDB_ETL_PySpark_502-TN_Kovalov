@@ -1,0 +1,12 @@
+# Spark у контейнері з офіційним образом Apache Spark (Linux + Java + Python)
+services:
+  spark:
+    image: spark:python3
+    working_dir: /opt/project
+    volumes:
+      - .:/opt/project
+      - ./conf/log4j2.properties:/opt/spark/conf/log4j2.properties:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+    entrypoint: ["/opt/spark/bin/spark-submit", "--driver-memory", "5g"]
+    command: ["main.py"]
